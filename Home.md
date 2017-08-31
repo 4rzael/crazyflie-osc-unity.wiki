@@ -19,16 +19,16 @@ It uses the protocol OSC (open sound system) to communicate with a python server
 This project is separated in two parts : The core, allowing you to control a swarm, and a part specific to an art performance (spheres curieuses). The second part should be separated from the former in the future.
 
 ### core
-* [Setting up the project](setup.md)
-* [General interface](interface.md)
-* [Scripts](scripts/scripts.md)
-  * [SceneManager](scripts/SceneManager.md)
-  * [OscManager](scripts/OscManager.md)
-  * [LpsManager](scripts/LpsManager.md)
-  * [DronesManager](scripts/DronesManager.md)
-    * [Drone](scripts/Drone.md)
+* [Setting up the project](setup)
+* [General interface](interface)
+* [Scripts](scripts/scripts)
+  * [SceneManager](scripts/SceneManager)
+  * [OscManager](scripts/OscManager)
+  * [LpsManager](scripts/LpsManager)
+  * [DronesManager](scripts/DronesManager)
+    * [Drone](scripts/Drone)
 ### spheres curieuses
-* [Controller](scripts/Controller.md)
-  * [ControlMode](scripts/Control.md)
-  * [TrajectoryManager](scripts/TrajectoryManager.md)
-    * [Trajectory](scripts/Trajectory.md)
+* [Controller](scripts/Controller)
+  * [ControlMode](scripts/Control)
+  * [TrajectoryManager](scripts/TrajectoryManager)
+    * [Trajectory](scripts/Trajectory)
