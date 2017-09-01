@@ -8,12 +8,12 @@ This script handles everything related to OSC. It is not as important for the us
 
 ![](/images/OscManager/Interface.png)
 
-* Local IP / Port : Put this computer IP/PORT. Used by other OSC servers to send data to the Unity client.
-* Servers : List of distant servers :
-  * drones : the crazyflie-osc inner-server
-    * IP / Port : The IP / Port of the distant server (can be localhost)
-  * drones_meta : the crazyflie-osc meta-server
-    * IP / Port : The IP / Port of the distant server (can be localhost)
+* `Local IP / Port` : Put this computer IP/PORT. Used by other OSC servers to send data to the Unity client.
+* `Servers` : List of distant servers :
+  * `drones` : the crazyflie-osc inner-server
+    * `IP / Port` : The IP / Port of the distant server (can be localhost)
+  * `drones_meta` : the crazyflie-osc meta-server
+    * `IP / Port` : The IP / Port of the distant server (can be localhost)
 
 ## Code
 

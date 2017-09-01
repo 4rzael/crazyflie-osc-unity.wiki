@@ -8,25 +8,25 @@ This script's role is to manage the creation/initialization/destruction of the d
 
 ![](/images/DronesManager/Interface.png)
 
-* Drone Prefab : The prefab of the drone to put in the scene.
-* Drone Osc Topic : The drone submodule topic in the `drones` OSC server
+* `Drone Prefab` : The prefab of the drone to put in the scene.
+* `Drone Osc Topic` : The drone submodule topic in the `drones` OSC server
 
-* Drones Configs
-  * Size : The number of drones you own
-  * Drone X : A drone
-    * Checkbox : Should the drone be used this time
-    * text input : radio URI of the drone
-    * color picker : the color of the drone GameObject to create
+* `Drones Configs`
+  * `Size` : The number of drones you own
+  * `Drone X` : A drone
+    * `Checkbox` : Should the drone be used this time
+    * `text input` : radio URI of the drone
+    * `color picker` : the color of the drone GameObject to create
 
-* Recreate drones : Recreates the drones GameObjects in the scene
-* Remove drones : Removes the drones GameObjects from the scene
+* `Recreate drones` : Recreates the drones GameObjects in the scene
+* `Remove drones` : Removes the drones GameObjects from the scene
 
 #### Broadcast functions
-* OSC - Connect - all : Asks to every drone to connect through OSC
-* Osc - Start Position Sync : Asks to every drone to start sending the position of the gameObject as a goal
-* Osc - Stop Position Sync : Asks to every drone to stop sending the position of the gameObject as a goal
-* Osc - Reset Kalman Filter - all : Asks to every drone to reset their kalman filters
-* Osc - ELERGENCY - all : Asks to every drone to make an emergency stop
+* `OSC - Connect - all` : Asks to every drone to connect through OSC
+* `OSC - Start Position Sync` : Asks to every drone to start sending the position of the gameObject as a goal
+* `OSC - Stop Position Sync` : Asks to every drone to stop sending the position of the gameObject as a goal
+* `OSC - Reset Kalman Filter - all` : Asks to every drone to reset their kalman filters
+* `OSC - EMERGENCY - all` : Asks to every drone to make an emergency stop
 
 ## Code
 

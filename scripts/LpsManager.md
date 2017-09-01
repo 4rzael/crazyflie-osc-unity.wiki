@@ -9,19 +9,19 @@ It can create them, store their positions, and send them to the drones.
 
 ![](/images/LpsManager/Interface.png)
 
-* Lps Node Prefab : The Prefab used to visualize LPS nodes
-* Lps Nodes Positions : Nodes position configuration
-  * Size : Number of nodes
-  * Elements : The position of each element (Y being the height)
-* Lps Osc Topic : The lps module topic in the `drones` OSC server
+* `Lps Node Prefab` : The Prefab used to visualize LPS nodes
+* `Lps Nodes Positions` : Nodes position configuration
+  * `Size` : Number of nodes
+  * `Elements` : The position of each element (Y being the height)
+* `Lps Osc Topic` : The lps module topic in the `drones` OSC server
 
-* START : Shouldn't be useful, act as if the script started up
+* `START` : Shouldn't be useful, act as if the script started up
 
-* Recreate nodes : Recreates LPS GameObjects from the positions stored in this manager
-* Send config through OSC : Sends the nodes positions to the `drones` OSC server. Useful if it didn't work at startup.
+* `Recreate nodes` : Recreates LPS GameObjects from the positions stored in this manager
+* `Send config through OSC` : Sends the nodes positions to the `drones` OSC server. Useful if it didn't work at startup.
   * ###### NOTE : The position sent is the one stored in the manager, not the GameObjects one. Yeah. That's strange.
-* Save positions : the opposite of `Recreate nodes` : Retrieve the positions from the LPS GameObjects and store them in this manager.
-* Remove nodes : Remove LPS GameObjects from the scene.
+* `Save positions` : the opposite of `Recreate nodes` : Retrieve the positions from the LPS GameObjects and store them in this manager.
+* `Remove nodes` : Remove LPS GameObjects from the scene.
 
 ## Code
 
