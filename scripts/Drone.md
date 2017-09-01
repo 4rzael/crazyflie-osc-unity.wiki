@@ -5,7 +5,7 @@ Let's get to the biggest part : The Drone script.
 It represents one drone, and contains pretty much everything related to it.
 
 ## Interface
-![](../images/Drone/Interface.png)
+[[/images/Drone/Interface.png]]
 
 * `Real Position Marker Prefab` : This script shows the real position of the drone by moving a GameObject. This is its prefab.
 * `Base Topic` : The drone submodule topic in the `drones` OSC server
