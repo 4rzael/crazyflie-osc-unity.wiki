@@ -6,7 +6,7 @@ This script handles everything related to OSC. It is not as important for the us
 
 ## Interface
 
-![](../images/OscManager/Interface.png)
+[[/images/OscManager/Interface.png]]
 
 * `Local IP / Port` : Put this computer IP/PORT. Used by other OSC servers to send data to the Unity client.
 * `Servers` : List of distant servers :

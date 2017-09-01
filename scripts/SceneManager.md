@@ -10,7 +10,7 @@ This script's role is to organize the whole scene. It can be considered as the "
 
 Its interface is really simple :
 
-![](../images/SceneManager/Interface.png)
+[[/images/SceneManager/Interface.png)]]
 
 * `Start all` : This button allows to start the SceneManager routine. It should be useless as it is done on script startup
 * `Stop all` : This button allows to stop the SceneManager routine. Useless too
