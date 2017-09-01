@@ -6,7 +6,7 @@ This script's role is to manage the creation/initialization/destruction of the d
 
 ## Interface
 
-![](/images/DronesManager/Interface.png)
+![](../images/DronesManager/Interface.png)
 
 * `Drone Prefab` : The prefab of the drone to put in the scene.
 * `Drone Osc Topic` : The drone submodule topic in the `drones` OSC server

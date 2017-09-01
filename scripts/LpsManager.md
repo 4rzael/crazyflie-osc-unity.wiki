@@ -7,7 +7,7 @@ It can create them, store their positions, and send them to the drones.
 
 ## Interface
 
-![](/images/LpsManager/Interface.png)
+![](../images/LpsManager/Interface.png)
 
 * `Lps Node Prefab` : The Prefab used to visualize LPS nodes
 * `Lps Nodes Positions` : Nodes position configuration

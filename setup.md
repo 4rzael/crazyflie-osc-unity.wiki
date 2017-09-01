@@ -17,21 +17,21 @@ Then, let's configure it :
   * Set two servers : `drones` and `drones_meta`. By default, their ip should be `127.0.0.1` and their ports respectively `5005` and `5006`.
   * Configure you local ip/port. If the OSC server is in local, just put `127.0.0.1`. Else, put the IP of this computer.
 
-![](images/setup/OscManager.png)
+![](./images/setup/OscManager.png)
 
 * Click on the LpsManager GameObject.
   * Set the number of anchors to represent your current setup.
   * Set each anchor positions.
   * Click on Recreate Nodes to creates the LPS nodes in the scene at correct positions.
 
-![](images/setup/LpsManager.png)
+![](./images/setup/LpsManager.png)
 
 * Click on the DronesManager GameObject.
   * Set the drone numbers to be the number of drones you own.
   * For each drone, put its radio URI. You can also change its color.
   * Tick the drones you currently want run. (in this example : Drone 1)
 
-![](images/setup/DronesManager.png)
+![](./images/setup/DronesManager.png)
 
 ---
 
